@@ -2,7 +2,7 @@
     "name": "TestDotaTs",
     "description": "test",
     "license": "MIT",
-    "repository": "https://github.com/XavierCHN/TestDotaTs",
+    "repository": "https://github.com/Wlm520cq/TestDotaTs",
     "scripts": {
         "lint": "eslint --ext .js,.ts,.tsx --quiet --fix \"./content/panorama/src/**/*.{js,ts,tsx}\" \"./game/scripts/src/**/*.{js,ts,tsx}\" \"./scripts/**/*.{js,ts,tsx}\"",
         "postinstall": "tsx scripts/install.ts",
